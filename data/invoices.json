@@ -1,0 +1,22 @@
+[
+    {
+        "customer": "Müller Maschinenbau GmbH",
+        "amount": 2500,
+        "status": "overdue"
+    },
+    {
+        "customer": "Schmidt Industrie AG",
+        "amount": 800,
+        "status": "paid"
+    },
+    {
+        "customer": "Kaya Technik GmbH",
+        "amount": 4200,
+        "status": "overdue"
+    },
+    {
+        "customer": "Test GmbH",
+        "amount": 7000,
+        "status": "overdue"
+    }
+]
