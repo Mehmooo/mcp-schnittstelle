@@ -9,8 +9,10 @@ def get_customer_by_id(customer_id: int):
 
     with open(file_path, "r", encoding="utf-8") as file:
         customers = json.load(file)
-        print(customers)
 
-    customer = [customer for customer, x in customers if customers[x]["id"] == customer_id]
+    customer = []
+    for i in range(0, len(customers), 1):
+        if (customers[i]['id'] == customer_id):
+            customer.append(customers[i])
 
     return customer
