@@ -16,3 +16,13 @@ def get_order_by_id(order_id: int):
             order.append(orders[i])
     
     return order
+
+def get_all_orders():
+    file_path = (Path(__file__).parent.parent / "data" / "orders.json")
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        orders = json.load(file)
+    
+    all_orders = [order for order in orders]
+
+    return all_orders

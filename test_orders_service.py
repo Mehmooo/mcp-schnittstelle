@@ -1,6 +1,7 @@
-from tools.orders import get_order
+from tools.orders import get_order, get_orders
 
-result = get_order(4)
+specificOrder = get_order(4)
+allOrders = get_orders()
 
 print("Bestellung:")
-print(result)
+print(allOrders)
