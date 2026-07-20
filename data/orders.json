@@ -1,0 +1,32 @@
+[
+    {
+        "order_id": 1,
+        "customer_id": 1,
+        "product": "Hydraulikpumpe",
+        "amount": 3200
+    },
+    {
+        "order_id": 2,
+        "customer_id": 1,
+        "product": "Ventilblock",
+        "amount": 950
+    },
+    {
+        "order_id": 3,
+        "customer_id": 2,
+        "product": "Industrieroboter",
+        "amount": 18500
+    },
+    {
+        "order_id": 4,
+        "customer_id": 3,
+        "product": "Sensorpaket",
+        "amount": 2100
+    },
+    {
+        "order_id": 5,
+        "customer_id": 3,
+        "product": "Steuerplatine",
+        "amount": 1750
+    }
+]

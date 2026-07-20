@@ -2,6 +2,7 @@ from mcp.server.fastmcp import FastMCP
 
 from tools.invoices import get_open_invoices
 from tools.customers import get_customer
+from tools.orders import get_order
 
 mcp = FastMCP("Company Agent")
 
@@ -29,6 +30,16 @@ def customer_lookup(customer_id: int):
     """
     return get_customer(customer_id)
 
+@mcp.tool()
+def order_lookup(order_id: int):
+    """
+    Sucht eine Bestellung anhand der Bestellungs ID.
+
+    Nutze dieses Tool, wenn Nutzer Informationen über eine bestimme
+    Bestellung haben möchte
+    """
+
+    return get_order(order_id)
 
 
 if __name__ == "__main__":
